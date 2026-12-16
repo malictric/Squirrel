@@ -8,7 +8,7 @@
 
 ## Tentang Project
 
-Dokumentasi uji simulasi besaran arus, V=12V, R=6Ω
+Dokumentasi uji simulasi besar ampere, V=10V, R=1000Ω
 
 ## Informasi Project
 
